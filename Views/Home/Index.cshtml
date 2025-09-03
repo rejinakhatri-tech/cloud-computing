@@ -1,0 +1,109 @@
+@{
+    ViewData["Title"] = "Home";
+}
+
+<!-- Hero Section -->
+<section class="hero-section">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-8 mx-auto hero-content">
+                <h1 class="display-4 mb-4">Welcome to ISMT College</h1>
+                <p class="lead mb-4">Empowering minds, shaping futures through quality education and innovation.</p>
+                <div class="d-flex gap-3 justify-content-center">
+                    <a class="btn btn-primary btn-lg" asp-controller="Home" asp-action="Courses" role="button">Explore Courses</a>
+                    <a class="btn btn-outline-primary btn-lg" asp-controller="Home" asp-action="About" role="button">Learn More</a>
+                </div>
+            </div>
+        </div>
+        <div class="row mt-5">
+            <div class="col-12 text-center">
+                <div class="hero-image">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center mb-5">
+                <h2 class="display-5 mb-3">Why Choose ISMT College?</h2>
+                <p class="lead">Discover what makes us the preferred choice for quality education</p>
+            </div>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-body text-center">
+                        <i class="fas fa-award text-primary mb-3" style="font-size: 2.5rem;"></i>
+                        <h5 class="card-title">Quality Education</h5>
+                        <p class="card-text">We provide world-class education with experienced faculty and modern facilities to help students achieve their academic goals.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-body text-center">
+                        <i class="fas fa-laptop-code text-primary mb-3" style="font-size: 2.5rem;"></i>
+                        <h5 class="card-title">Innovation & Technology</h5>
+                        <p class="card-text">Our curriculum integrates cutting-edge technology and innovative teaching methods to prepare students for the future.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-body text-center">
+                        <i class="fas fa-chart-line text-primary mb-3" style="font-size: 2.5rem;"></i>
+                        <h5 class="card-title">Student Success</h5>
+                        <p class="card-text">We are committed to student success with comprehensive support services, career guidance, and placement assistance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Statistics Section -->
+<section class="py-5" style="background-color: var(--bg-secondary);">
+    <div class="container">
+        <div class="row text-center">
+            <div class="col-md-3 mb-4">
+                <div class="stat-counter">5000+</div>
+                <h6>Active Students</h6>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="stat-counter">200+</div>
+                <h6>Expert Faculty</h6>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="stat-counter">50+</div>
+                <h6>Programs Offered</h6>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="stat-counter">95%</div>
+                <h6>Placement Rate</h6>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Call to Action Section -->
+<section class="py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <div class="jumbotron">
+                    <h2 class="display-5 mb-3">Ready to Start Your Journey?</h2>
+                    <p class="lead mb-4">Join thousands of successful graduates who have built their careers with ISMT College.</p>
+                    <div class="d-flex justify-content-center gap-3 flex-wrap">
+                        <a class="btn btn-light btn-lg" asp-controller="Home" asp-action="Contact" role="button">Get in Touch</a>
+                        <a class="btn btn-outline-light btn-lg" asp-controller="Home" asp-action="Courses" role="button">Apply Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

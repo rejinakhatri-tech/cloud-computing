@@ -1,0 +1,28 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "webAppName": {
+      "value": "ismtcollege-webapp"
+    },
+    "appServicePlanName": {
+      "value": "ismtcollege-plan"
+    },
+    "postgresqlServerName": {
+      "value": "ismtcollege-db"
+    },
+    "databaseName": {
+      "value": "ismtcollege"
+    },
+    "administratorLogin": {
+      "value": "dbadmin"
+    },
+    "administratorLoginPassword": {
+      "value": "SecurePassword123!"
+    },
+    "location": {
+      "value": "East US"
+    }
+  }
+}
+

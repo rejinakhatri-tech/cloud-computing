@@ -1,0 +1,121 @@
+@model ISMTCollege.Models.Contact
+@{
+    ViewData["Title"] = "Contact Us";
+}
+
+<div class="container">
+    <div class="row">
+        <div class="col-12">
+            <h1 class="display-4 text-center mb-5">Contact Us</h1>
+            <p class="lead text-center mb-5">
+                We'd love to hear from you. Send us a message and we'll respond as soon as possible.
+            </p>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-lg-8 mx-auto">
+            <div class="card shadow">
+                <div class="card-body">
+                    <form asp-action="Contact" method="post">
+                        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+                        
+                        <div class="mb-3">
+                            <label asp-for="Name" class="form-label">Full Name *</label>
+                            <input asp-for="Name" class="form-control" placeholder="Enter your full name" />
+                            <span asp-validation-for="Name" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Email" class="form-label">Email Address *</label>
+                            <input asp-for="Email" class="form-control" placeholder="Enter your email address" />
+                            <span asp-validation-for="Email" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Message" class="form-label">Message *</label>
+                            <textarea asp-for="Message" class="form-control" rows="5" placeholder="Enter your message here..."></textarea>
+                            <span asp-validation-for="Message" class="text-danger"></span>
+                        </div>
+
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary btn-lg">
+                                <i class="fas fa-paper-plane me-2"></i>Send Message
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-5">
+        <div class="col-lg-4 mb-4">
+            <div class="card h-100 text-center">
+                <div class="card-body">
+                    <i class="fas fa-map-marker-alt text-primary mb-3" style="font-size: 3rem;"></i>
+                    <h5 class="card-title">Visit Us</h5>
+                    <p class="card-text">
+                        123 Education Street<br>
+                        Academic District<br>
+                        City, State 12345
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 mb-4">
+            <div class="card h-100 text-center">
+                <div class="card-body">
+                    <i class="fas fa-phone text-success mb-3" style="font-size: 3rem;"></i>
+                    <h5 class="card-title">Call Us</h5>
+                    <p class="card-text">
+                        Main Office: (555) 123-4567<br>
+                        Admissions: (555) 123-4568<br>
+                        Student Services: (555) 123-4569
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 mb-4">
+            <div class="card h-100 text-center">
+                <div class="card-body">
+                    <i class="fas fa-envelope text-info mb-3" style="font-size: 3rem;"></i>
+                    <h5 class="card-title">Email Us</h5>
+                    <p class="card-text">
+                        General: info@ismtcollege.edu<br>
+                        Admissions: admissions@ismtcollege.edu<br>
+                        Support: support@ismtcollege.edu
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-4">
+        <div class="col-12">
+            <div class="card bg-light">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Office Hours</h5>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <p class="mb-1"><strong>Monday - Friday:</strong> 8:00 AM - 6:00 PM</p>
+                            <p class="mb-1"><strong>Saturday:</strong> 9:00 AM - 2:00 PM</p>
+                        </div>
+                        <div class="col-md-6">
+                            <p class="mb-1"><strong>Sunday:</strong> Closed</p>
+                            <p class="mb-1"><strong>Holidays:</strong> Check our calendar</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
+
